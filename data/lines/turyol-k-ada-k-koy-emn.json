@@ -1,0 +1,1 @@
+{"id":"turyol-k-ada-k-koy-emn","name":"K.ADA_K.KOY_EMN","long_name":"Kınalıada - Kadıköy (metro) - Eminönü","mode":"ferry","color":"","text_color":"","agency":"turyol","directions":[{"headsign":"Eminönü Turyol","stops":["fer_94978","fer_94972","fer_94969"],"offsets":[0,46,66],"first_last":{"weekday":["07:50","19:50"],"saturday":["07:50","20:35"],"sunday":["13:35","20:35"]}}]}

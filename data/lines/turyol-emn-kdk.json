@@ -1,0 +1,1 @@
+{"id":"turyol-emn-kdk","name":"EMN_KDK","long_name":"Eminönü - Kadıköy (metro)","mode":"ferry","color":"","text_color":"","agency":"turyol","directions":[{"headsign":"Kadıköy Turyol","stops":["fer_94969","fer_94972"],"offsets":[0,31],"first_last":{"weekday":["07:20","21:30"],"saturday":["07:10","21:30"],"sunday":["08:00","21:30"]}}]}

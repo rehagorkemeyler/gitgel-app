@@ -1,0 +1,1 @@
+{"id":"sehir_hatlari-emgn-cngk","name":"EMGN-ÇNGK","long_name":"Emirgan-çengelköy","mode":"ferry","color":"","text_color":"","agency":"sehir_hatlari","directions":[{"headsign":"Çengelköy ŞH.","stops":["fer_18937","fer_18925","fer_18926","fer_18946","fer_18928","fer_18917"],"offsets":[0,5,15,25,30,40],"first_last":{"weekday":["19:30","19:30"]}}]}

@@ -1,0 +1,1 @@
+{"id":"sehir_hatlari-krk-emn-kdk","name":"KRK-EMN-KDK","long_name":"Karaköy-eminönü-kadıköy","mode":"ferry","color":"","text_color":"","agency":"sehir_hatlari","directions":[{"headsign":"Yeni Kadıköy ŞH.","stops":["fer_18920","fer_94867","fer_18915"],"offsets":[0,16,37],"first_last":{"sunday":["07:30","07:30"]}}]}

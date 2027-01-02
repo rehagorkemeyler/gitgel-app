@@ -1,0 +1,1 @@
+{"id":"sehir_hatlari-bgz-22","name":"BĞZ-22","long_name":"Boğaza Gidiş","mode":"ferry","color":"","text_color":"","agency":"sehir_hatlari","directions":[{"headsign":"Çengelköy ŞH.","stops":["fer_18908","fer_18910","fer_18932","fer_18917"],"offsets":[0,15,30,40],"first_last":{"weekday":["17:15","17:15"]}}]}

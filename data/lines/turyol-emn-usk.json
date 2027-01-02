@@ -1,0 +1,1 @@
+{"id":"turyol-emn-usk","name":"EMN_USK","long_name":"Eminönü - Üsküdar","mode":"ferry","color":"","text_color":"","agency":"turyol","directions":[{"headsign":"Üsküdar Turyol","stops":["fer_94969","fer_94971"],"offsets":[0,26],"first_last":{"weekday":["07:00","21:30"],"saturday":["07:15","21:30"],"sunday":["08:00","21:30"]}}]}

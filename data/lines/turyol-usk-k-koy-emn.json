@@ -1,0 +1,1 @@
+{"id":"turyol-usk-k-koy-emn","name":"USK_K.KOY_EMN","long_name":"Üsküdar - Karaköy - Eminönü","mode":"ferry","color":"","text_color":"","agency":"turyol","directions":[{"headsign":"Eminönü Turyol","stops":["fer_94971","fer_94970","fer_94969"],"offsets":[0,60,120],"first_last":{"weekday":["10:00","21:00"],"saturday":["09:30","21:00"],"sunday":["07:20","21:00"]}}]}

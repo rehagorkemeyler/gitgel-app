@@ -1,0 +1,1 @@
+{"id":"sehir_hatlari-ergvn","name":"ERGVN","long_name":"Erguvan Turu","mode":"ferry","color":"","text_color":"","agency":"sehir_hatlari","directions":[{"headsign":"Üsküdar ŞH.","stops":["fer_18936","fer_18940","fer_18909"],"offsets":[0,20,35],"first_last":{"weekday":["11:00","11:00"],"saturday":["11:00","11:00"],"sunday":["11:00","11:00"]}}]}

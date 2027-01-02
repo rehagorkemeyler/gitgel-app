@@ -1,0 +1,1 @@
+{"id":"sehir_hatlari-bgz-7","name":"BĞZ-7","long_name":"Boğazdan Geliş","mode":"ferry","color":"","text_color":"","agency":"sehir_hatlari","directions":[{"headsign":"Kabataş ŞH.","stops":["fer_18914","fer_18934","fer_18925","fer_18926","fer_18921","fer_18909","fer_18918"],"offsets":[0,10,25,35,40,60,70],"first_last":{"weekday":["07:15","07:15"]}}]}

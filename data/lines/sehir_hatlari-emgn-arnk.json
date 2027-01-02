@@ -1,0 +1,1 @@
+{"id":"sehir_hatlari-emgn-arnk","name":"EMGN-ARNK","long_name":"Emirgan-arnavutköy","mode":"ferry","color":"","text_color":"","agency":"sehir_hatlari","directions":[{"headsign":"Arnavutköy ŞH.","stops":["fer_18937","fer_18925","fer_18926","fer_18942","fer_18946","fer_18928"],"offsets":[0,5,15,20,25,30],"first_last":{"weekday":["16:15","16:15"],"saturday":["16:15","16:15"]}}]}

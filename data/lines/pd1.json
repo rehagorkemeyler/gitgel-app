@@ -1,0 +1,1 @@
+{"id":"pd1","name":"PD1","long_name":"Yenikapı - Nişanca","mode":"bus","color":"","text_color":"","agency":"1","directions":[{"headsign":"Yenikapı Etkinlik Alanı","stops":["5251900","5251901","5251904","5251902","579594"],"offsets":[0,2,4,5,7],"first_last":{"weekday":["07:00","21:20"],"saturday":["07:00","21:20"],"sunday":["07:00","21:20"]}}]}

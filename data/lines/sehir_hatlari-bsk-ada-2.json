@@ -1,0 +1,1 @@
+{"id":"sehir_hatlari-bsk-ada-2","name":"BŞK-ADA_2","long_name":"Beşiktaş-kınalıada-burgazada","mode":"ferry","color":"","text_color":"","agency":"sehir_hatlari","directions":[{"headsign":"Burgazada ŞH.","stops":["fer_18910","fer_18912","fer_18929"],"offsets":[0,45,60],"first_last":{"weekday":["07:30","18:15"],"saturday":["07:30","18:15"],"sunday":["09:45","18:15"]}}]}

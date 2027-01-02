@@ -1,0 +1,1 @@
+{"id":"turyol-kdk-emn-k-koy","name":"KDK_EMN_K.KOY","long_name":"Kadıköy (metro) - Eminönü - Karaköy","mode":"ferry","color":"","text_color":"","agency":"turyol","directions":[{"headsign":"Karaköy Turyol","stops":["fer_94972","fer_94969","fer_94970"],"offsets":[0,31,37],"first_last":{"weekday":["07:00","20:00"],"saturday":["07:00","20:00"],"sunday":["09:45","20:00"]}}]}

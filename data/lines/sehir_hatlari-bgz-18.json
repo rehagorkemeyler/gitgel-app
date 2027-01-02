@@ -1,0 +1,1 @@
+{"id":"sehir_hatlari-bgz-18","name":"BĞZ-18","long_name":"Boğaza Gidiş","mode":"ferry","color":"","text_color":"","agency":"sehir_hatlari","directions":[{"headsign":"Beykoz ŞH.","stops":["fer_18908","fer_18910","fer_18950","fer_18937","fer_18934","fer_18914"],"offsets":[0,15,25,50,65,85],"first_last":{"weekday":["18:35","18:35"]}}]}

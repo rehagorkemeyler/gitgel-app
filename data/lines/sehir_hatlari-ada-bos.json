@@ -1,0 +1,1 @@
+{"id":"sehir_hatlari-ada-bos","name":"ADA - BOS","long_name":"Adalar - Bostancı","mode":"ferry","color":"","text_color":"","agency":"sehir_hatlari","directions":[{"headsign":"Bostancı ŞH.","stops":["fer_18948","fer_18911","fer_18913"],"offsets":[0,21,49],"first_last":{"weekday":["07:00","07:00"],"saturday":["07:00","07:00"],"sunday":["07:05","07:05"]}}]}

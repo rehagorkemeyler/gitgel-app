@@ -1,0 +1,1 @@
+{"id":"sehir_hatlari-bgz-5","name":"BĞZ-5","long_name":"Boğazdan Geliş","mode":"ferry","color":"","text_color":"","agency":"sehir_hatlari","directions":[{"headsign":"Eminönü-Boğaz ŞH.","stops":["fer_18926","fer_18942","fer_18917","fer_18910","fer_18908"],"offsets":[0,10,25,40,60],"first_last":{"weekday":["07:15","07:15"]}}]}

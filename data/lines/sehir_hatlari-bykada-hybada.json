@@ -1,0 +1,1 @@
+{"id":"sehir_hatlari-bykada-hybada","name":"BYKADA-HYBADA","long_name":"Heybeliada-büyükada","mode":"ferry","color":"","text_color":"","agency":"sehir_hatlari","directions":[{"headsign":"Büyükada ŞH.","stops":["fer_18911","fer_18948"],"offsets":[0,15],"first_last":{"weekday":["08:30","08:30"],"saturday":["08:30","08:30"],"sunday":["08:30","08:30"]}}]}

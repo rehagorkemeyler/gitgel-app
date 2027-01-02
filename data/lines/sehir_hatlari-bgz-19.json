@@ -1,0 +1,1 @@
+{"id":"sehir_hatlari-bgz-19","name":"BĞZ-19","long_name":"Boğaza Gidiş","mode":"ferry","color":"","text_color":"","agency":"sehir_hatlari","directions":[{"headsign":"Arnavutköy ŞH.","stops":["fer_18908","fer_18910","fer_18927","fer_18932","fer_18917","fer_18928"],"offsets":[0,15,25,35,45,55],"first_last":{"weekday":["18:20","18:20"]}}]}

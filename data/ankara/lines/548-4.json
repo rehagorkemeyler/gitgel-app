@@ -1,0 +1,1 @@
+{"id":"548-4","name":"548-4","long_name":"(Öta) Beypazarı-Çayırhan","mode":"bus","color":"","text_color":"","agency":"ego","directions":[{"headsign":"Sanayi","stops":["eg_54801","eg_54802","eg_54803","eg_54804","eg_54810","eg_54812","eg_54820"],"offsets":[0,1,2,3,4,5,6],"first_last":{"saturday":["08:01","19:01"],"sunday":["08:01","19:01"],"weekday":["07:16","19:01"]}}]}

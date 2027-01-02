@@ -1,0 +1,1 @@
+{"id":"t3","name":"T3","long_name":"Kadıköy-Moda Tramvay Hattı","mode":"tram","color":"AE6319","text_color":"FFFFFF","agency":"metro_istanbul","directions":[{"headsign":"Kadıköy İDO","stops":["mi_197","mi_189"],"offsets":[0,2],"first_last":{"saturday":["08:44","21:14"],"sunday":["10:14","20:14"],"weekday":["07:24","21:14"]}}]}
